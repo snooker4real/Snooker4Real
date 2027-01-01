@@ -1,71 +1,100 @@
 <div align="center">
 
-# Jonathan Cindano
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:1a2e05,100:a3e635&height=220&section=header&text=Jonathan%20Cindano&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=Full-stack%20Java%20%2F%20Angular%20%C2%B7%20Backend%20first&descSize=18&descAlignY=72" alt="Jonathan Cindano — Full-stack Java / Angular, backend first" width="100%" />
 
 <a href="https://github.com/snooker4real">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A3E635&center=true&vCenter=true&width=640&lines=Full-stack+developer+%7C+Java+%2F+Angular;Backend+first+%3A+Spring+%C2%B7+Quarkus+%C2%B7+APIs;Code+hard.+Lift+heavy.+Play+smart." alt="Full-stack developer, Java / Angular, backend first" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=A3E635&center=true&vCenter=true&width=640&lines=Building+APIs+that+scale;Java+%C2%B7+Spring+%C2%B7+Quarkus+%C2%B7+Angular;Code+hard.+Lift+heavy.+Play+smart." alt="Building APIs that scale — Java, Spring, Quarkus, Angular" />
 </a>
 
-**Lyon, France** · 6 years building web platforms, strongest on the backend
+**📍 Lyon, France** · 6 years building web platforms, strongest on the backend
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonathan-c-7298b2133/)
-[![Email](https://img.shields.io/badge/Email-111827?style=flat-square&logo=icloud&logoColor=white)](mailto:cindanojonathan@icloud.com)
-[![YouTube](https://img.shields.io/badge/Sudo%20Dodo-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@sudododo-p7b)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonathan-c-7298b2133/)
+[![Email](https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=icloud&logoColor=white)](mailto:cindanojonathan@icloud.com)
+[![YouTube](https://img.shields.io/badge/Sudo%20Dodo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@sudododo-p7b)
 
 </div>
 
 ---
 
-## About
+## `$ whoami`
 
-Full-stack developer with a backend core: Java ecosystems, REST API design,
-microservices and event-driven systems. Enterprise experience across public
-sector and telecom platforms (URSSAF, SNCF, Orange), including RabbitMQ-based
-messaging. On the front side: Angular and TypeScript. Clean architecture,
-performance and shipping things people actually use.
+```yaml
+name: Jonathan Cindano
+role: Full-stack developer, backend first
+stack: Java · Spring Boot · Quarkus · Angular · TypeScript
+enterprise: URSSAF · SNCF · Orange (RabbitMQ messaging)
+focus: REST APIs, microservices, event-driven systems, performance
+off_screen: strength training 🏋️ · tennis · soccer · ESP32 · 3D printing
+```
 
-Outside the editor: strength training, tennis, soccer, ESP32 electronics and
-3D printing. Discipline applies everywhere.
+Clean architecture, measurable performance, and shipping things people
+actually use. Discipline applies everywhere — in code and under the bar.
 
-## Featured projects
+---
+
+## 🚀 Featured projects
+
+<div align="center">
+
+<a href="https://apps.apple.com/app/sudogym/id6845640301">
+  <img src="https://img.shields.io/badge/SudoGym-Workout_tracker_on_the_App_Store-a3e635?style=for-the-badge&logo=apple&logoColor=black" alt="SudoGym on the App Store" />
+</a>
+<a href="https://github.com/snooker4real/esp32-academie">
+  <img src="https://img.shields.io/badge/ESP32_Acad%C3%A9mie-34_hands--on_projects-1a2e05?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32 Académie — 34 projects" />
+</a>
+<a href="https://www.youtube.com/@sudododo-p7b">
+  <img src="https://img.shields.io/badge/Sudo_Dodo-One_tech_concept,_one_minute-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Sudo Dodo on YouTube" />
+</a>
+
+</div>
 
 | Project | What it is | Stack |
 |---|---|---|
 | **Catchee** | Job-matching app — swipe-style discovery for candidates and recruiters | React Native · Quarkus · PostgreSQL |
-| [**SudoGym**](https://apps.apple.com/app/sudogym/id6845640301) | Workout tracker on the App Store, built for real training sessions | SwiftUI · Django |
+| [**SudoGym**](https://apps.apple.com/app/sudogym/id6845640301) | Workout tracker built for real training sessions, live on the App Store | SwiftUI · Django |
 | [**ESP32 Académie**](https://github.com/snooker4real/esp32-academie) | 34 hands-on ESP32 projects, from first blink to connected sensors | ESP32 · C++ · Python |
 | [**Sudo Dodo**](https://www.youtube.com/@sudododo-p7b) | Short tech videos — one concept, one minute, no fluff | Content · Video |
 
-## Tech stack
+<div align="center">
+  <a href="https://github.com/snooker4real/esp32-academie">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=snooker4real&repo=esp32-academie&theme=tokyonight&hide_border=true" alt="ESP32 Académie repository card" />
+  </a>
+</div>
 
-**Backend**
+---
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Quarkus](https://img.shields.io/badge/Quarkus-4695EB?style=flat-square&logo=quarkus&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**Frontend & mobile**
-
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-
-**Platform**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-## GitHub activity
+## 🛠️ Tech stack
 
 <div align="center">
 
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=java,spring,postgres,rabbitmq,python&theme=dark" alt="Java, Spring, PostgreSQL, RabbitMQ, Python" />
+
+![Quarkus](https://img.shields.io/badge/Quarkus-4695EB?style=flat-square&logo=quarkus&logoColor=white)
+
+**Frontend & mobile**
+
+<img src="https://skillicons.dev/icons?i=angular,ts,react,swift&theme=dark" alt="Angular, TypeScript, React, Swift" />
+
+**Platform**
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,linux&theme=dark" alt="Docker, Kubernetes, GitHub Actions, Linux" />
+
+</div>
+
+---
+
+## 📊 GitHub activity
+
+<div align="center">
+
+<img src="https://github-stats-extended.vercel.app/api?username=Snooker4Real&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" width="49%" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Snooker4Real&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" width="41%" />
+
 <img src="https://streak-stats.demolab.com?user=Snooker4Real&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub contribution streak" width="70%" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Snooker4Real&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="95%" />
 
 </div>
 
@@ -74,5 +103,7 @@ Outside the editor: strength training, tennis, soccer, ESP32 electronics and
 <div align="center">
 
 *“Code hard. Lift heavy. Play smart.”*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a3e635,45:1a2e05,100:0d1117&height=110&section=footer" alt="" width="100%" />
 
 </div>
